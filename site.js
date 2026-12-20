@@ -109,7 +109,7 @@
           if (result.ok && result.body.success) {
             form.reset();
             btn.textContent = "Thanks — we'll be in touch ✓";
-            setStatus("Got it! Will or Rory will call you within 2 business hours.", false);
+            setStatus("Got it! Will or Rory will aim to call you within a couple of business days.", false);
             if (typeof gtag === 'function') {
               gtag('event', 'conversion', { 'send_to': 'AW-18434846558/8_HRCM_d3fscEN7etdZE' });
             }

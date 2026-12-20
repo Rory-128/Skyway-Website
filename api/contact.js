@@ -3,7 +3,7 @@ const { Resend } = require('resend');
 const NOTIFY_TO = [
   'rory@manifestdigital.com.au',
   'will@manifestdigital.com.au',
-  'hello@skywaycleaning.com.au',
+  'windowsskyway@gmail.com',
 ];
 const FROM_ADDRESS = process.env.CONTACT_FROM_EMAIL || 'Skyway Cleaning <onboarding@resend.dev>';
 

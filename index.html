@@ -17,7 +17,7 @@
 <title>Skyway Cleaning — Melbourne's hard to reach window specialists</title>
 <meta name="description" content="Melbourne's hard-to-reach window cleaning specialists. Pressure washing and gutter clearing available. Fixed-price quotes within 2 hours — call 0426 666 354.">
 <link rel="canonical" href="https://www.skywaycleaning.com.au/">
-<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="icon" type="image/png" href="/images/brand/favicon.png">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Skyway Cleaning">
@@ -25,21 +25,21 @@
 <meta property="og:url" content="https://www.skywaycleaning.com.au/">
 <meta property="og:title" content="Skyway Cleaning — Melbourne's hard to reach window specialists">
 <meta property="og:description" content="Melbourne's hard-to-reach window cleaning specialists. Pressure washing and gutter clearing available. Fixed-price quotes within 2 hours — call 0426 666 354.">
-<meta property="og:image" content="https://www.skywaycleaning.com.au/images/window-after.jpg">
+<meta property="og:image" content="https://www.skywaycleaning.com.au/images/gallery/window-after.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Skyway Cleaning — Melbourne's hard to reach window specialists">
 <meta name="twitter:description" content="Melbourne's hard-to-reach window cleaning specialists. Pressure washing and gutter clearing available. Fixed-price quotes within 2 hours — call 0426 666 354.">
-<meta name="twitter:image" content="https://www.skywaycleaning.com.au/images/window-after.jpg">
+<meta name="twitter:image" content="https://www.skywaycleaning.com.au/images/gallery/window-after.jpg">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "Skyway Cleaning",
-  "image": "https://www.skywaycleaning.com.au/images/window-after.jpg",
+  "image": "https://www.skywaycleaning.com.au/images/gallery/window-after.jpg",
   "url": "https://www.skywaycleaning.com.au/",
   "telephone": "+61426666354",
-  "email": "hello@skywaycleaning.com.au",
+  "email": "windowsskyway@gmail.com",
   "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",
@@ -146,23 +146,16 @@
 
 <!--
   =============================================================================
-  IMAGES THIS PAGE EXPECTS  (drop real files at these exact paths)
-  Repo layout assumed:  /index.html  +  /images/*
+  IMAGES  (grouped by section under /images)
   -----------------------------------------------------------------------------
-    images/hero.jpg              hero background (window cleaner + pole)
-    images/window.png            service card – window cleaning
-    images/pressure.png          service card – pressure washing
-    images/gutter.png            service card – gutter cleaning
-    images/window-before.jpg     gallery – window before
-    images/window-after.jpg      gallery – window after
-    images/pressure-before.jpg   gallery – pressure before
-    images/pressure-after.jpg    gallery – pressure after
-    images/gutter-before.jpg     gallery – gutter before
-    images/gutter-after.jpg      gallery – gutter after
+    images/brand/      logo.svg (footer), logo-light.svg (nav), favicon.png
+    images/home/       hero.jpg – home page hero background (not added yet)
+    images/services/   window.png, blast.png, gutter.png – service cards
+    images/about/      about-1 … about-6.jpg – team / on-the-job photos
+    images/gallery/    window|pressure|gutter-before/after.jpg – before & after
   -----------------------------------------------------------------------------
-  PATHS: relative "images/x" works for a plain static site on Vercel
-  AND in VS Code Live Preview. If you later move to Next.js/Vite, change every
-  src to "/images/x" (the public/ folder becomes the web root there).
+  Images are reused across pages (e.g. the services page also uses about/ and
+  gallery/ photos) – the folder is where each image is mainly used.
   =============================================================================
 -->
 
@@ -248,7 +241,7 @@
   <nav style="position:fixed;top:16px;left:0;right:0;z-index:50;padding:0 16px">
     <div class="nav-bar" style="max-width:1152px;margin:0 auto;border-radius:28px">
       <div style="display:flex;align-items:center;justify-content:space-between;height:64px;padding:0 22px;gap:16px">
-        <a href="#home" style="display:flex;align-items:center;flex-shrink:0"><img src="/images/logo-light.svg" alt="Skyway Window Cleaning" width="159" height="52" style="display:block;height:52px;width:auto"></a>
+        <a href="#home" style="display:flex;align-items:center;flex-shrink:0"><img src="/images/brand/logo-light.svg" alt="Skyway Window Cleaning" width="159" height="52" style="display:block;height:52px;width:auto"></a>
         <div style="display:flex;align-items:center;gap:16px">
           <a class="nav-cta" href="tel:0426666354" style="display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:600;background:rgba(255,255,255,0.15);color:#fff;white-space:nowrap">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -271,7 +264,7 @@
 
   <section id="home" style="position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden;background:#0c2031">
     <div style="position:absolute;inset:0">
-      <img class="img-slot" src="images/hero.jpg" alt="Window cleaner using a water-fed pole on a Melbourne home">
+      <img class="img-slot" src="images/home/hero.jpg" alt="Window cleaner using a water-fed pole on a Melbourne home">
     </div>
     <div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(100deg, rgba(12,32,49,0.92) 0%, rgba(12,32,49,0.68) 45%, rgba(12,32,49,0.2) 78%, rgba(12,32,49,0) 100%)"></div>
     <div style="position:absolute;left:0;right:0;bottom:0;height:160px;pointer-events:none;background:linear-gradient(to top,#f6fafc,rgba(246,250,252,0))"></div>
@@ -319,7 +312,7 @@
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:24px">
         <a href="#quote" style="position:relative;border-radius:26px;overflow:hidden;border:1px solid #3092cf;box-shadow:0 20px 50px -20px rgba(48,146,207,0.45);display:block">
           <div style="position:relative;height:420px">
-            <img class="img-slot" src="images/window.png" alt="Window cleaning in progress">
+            <img class="img-slot" src="images/services/window.png" alt="Window cleaning in progress">
             <div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top, rgba(12,32,49,0.93) 0%, rgba(12,32,49,0.45) 45%, rgba(12,32,49,0) 80%)"></div>
             <span style="position:absolute;top:16px;left:16px;background:#3092cf;color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.12em;padding:6px 12px;border-radius:999px">Our speciality</span>
             <div style="position:absolute;left:0;right:0;bottom:0;padding:24px">
@@ -331,7 +324,7 @@
         </a>
         <a href="#quote" style="position:relative;border-radius:26px;overflow:hidden;border:1px solid #dbe6ee;display:block">
           <div style="position:relative;height:420px">
-            <img class="img-slot" src="images/blast.png" alt="Pressure washing a driveway">
+            <img class="img-slot" src="images/services/blast.png" alt="Pressure washing a driveway">
             <div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top, rgba(12,32,49,0.93) 0%, rgba(12,32,49,0.45) 45%, rgba(12,32,49,0) 80%)"></div>
             <div style="position:absolute;left:0;right:0;bottom:0;padding:24px">
               <h3 style="font-family:Archivo,sans-serif;color:#fff;font-size:24px;font-weight:700;margin:0 0 8px">Pressure Washing</h3>
@@ -342,7 +335,7 @@
         </a>
         <a href="#quote" style="position:relative;border-radius:26px;overflow:hidden;border:1px solid #dbe6ee;display:block">
           <div style="position:relative;height:420px">
-            <img class="img-slot" src="images/gutter.png" alt="Gutter cleaning on a roofline">
+            <img class="img-slot" src="images/services/gutter.png" alt="Gutter cleaning on a roofline">
             <div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top, rgba(12,32,49,0.93) 0%, rgba(12,32,49,0.45) 45%, rgba(12,32,49,0) 80%)"></div>
             <div style="position:absolute;left:0;right:0;bottom:0;padding:24px">
               <h3 style="font-family:Archivo,sans-serif;color:#fff;font-size:24px;font-weight:700;margin:0 0 8px">Gutter Cleaning</h3>
@@ -384,22 +377,22 @@
       <div style="margin-top:48px;position:relative">
         <div id="about-track" style="display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 4px 12px">
           <div class="about-slide" style="flex:0 0 calc((100% - 40px)/3);min-width:220px;scroll-snap-align:start;position:relative;border-radius:22px;overflow:hidden;border:1px solid #dbe6ee;aspect-ratio:4/5">
-            <img class="img-slot" src="images/about-1.jpg" alt="Will wiping down a glass pool fence panel">
+            <img class="img-slot" src="images/about/about-1.jpg" alt="Will wiping down a glass pool fence panel">
           </div>
           <div class="about-slide" style="flex:0 0 calc((100% - 40px)/3);min-width:220px;scroll-snap-align:start;position:relative;border-radius:22px;overflow:hidden;border:1px solid #dbe6ee;aspect-ratio:4/5">
-            <img class="img-slot" src="images/about-2.jpg" alt="Cleaning a high interior window from a ladder">
+            <img class="img-slot" src="images/about/about-2.jpg" alt="Cleaning a high interior window from a ladder">
           </div>
           <div class="about-slide" style="flex:0 0 calc((100% - 40px)/3);min-width:220px;scroll-snap-align:start;position:relative;border-radius:22px;overflow:hidden;border:1px solid #dbe6ee;aspect-ratio:4/5">
-            <img class="img-slot" src="images/about-3.jpg" alt="Cleaning a high exterior window from a ladder">
+            <img class="img-slot" src="images/about/about-3.jpg" alt="Cleaning a high exterior window from a ladder">
           </div>
           <div class="about-slide" style="flex:0 0 calc((100% - 40px)/3);min-width:220px;scroll-snap-align:start;position:relative;border-radius:22px;overflow:hidden;border:1px solid #dbe6ee;aspect-ratio:4/5">
-            <img class="img-slot" src="images/about-4.jpg" alt="Will squeegeeing a glass pool-fence door at a Melbourne home">
+            <img class="img-slot" src="images/about/about-4.jpg" alt="Will squeegeeing a glass pool-fence door at a Melbourne home">
           </div>
           <div class="about-slide" style="flex:0 0 calc((100% - 40px)/3);min-width:220px;scroll-snap-align:start;position:relative;border-radius:22px;overflow:hidden;border:1px solid #dbe6ee;aspect-ratio:4/5">
-            <img class="img-slot" src="images/about-5.jpg" alt="Cleaning an upper-storey window from a ladder on the garage roof">
+            <img class="img-slot" src="images/about/about-5.jpg" alt="Cleaning an upper-storey window from a ladder on the garage roof">
           </div>
           <div class="about-slide" style="flex:0 0 calc((100% - 40px)/3);min-width:220px;scroll-snap-align:start;position:relative;border-radius:22px;overflow:hidden;border:1px solid #dbe6ee;aspect-ratio:4/5">
-            <img class="img-slot" src="images/about-6.jpg" alt="Squeegeeing a high indoor window from a step ladder">
+            <img class="img-slot" src="images/about/about-6.jpg" alt="Squeegeeing a high indoor window from a step ladder">
           </div>
         </div>
         <button id="about-prev" type="button" aria-label="Previous photos" style="position:absolute;top:50%;left:8px;transform:translateY(-50%);width:40px;height:40px;border-radius:999px;border:none;background:rgba(255,255,255,0.9);color:#175b8c;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(12,32,49,0.3);z-index:2">‹</button>
@@ -427,11 +420,11 @@
         <div data-cat="window" style="background:#fff;border:1px solid #dbe6ee;border-radius:26px;overflow:hidden">
           <div style="display:grid;grid-template-columns:1fr 1fr">
             <div style="position:relative;height:224px;min-width:0;overflow:hidden">
-              <img class="img-slot" src="images/window-before.jpg" alt="Window before cleaning">
+              <img class="img-slot" src="images/gallery/window-before.jpg" alt="Window before cleaning">
               <span style="position:absolute;top:8px;left:8px;background:rgba(246,250,252,0.85);color:#0c2031;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;padding:2px 8px;border-radius:4px">Before</span>
             </div>
             <div style="position:relative;height:224px;min-width:0;overflow:hidden">
-              <img class="img-slot" src="images/window-after.jpg" alt="Window after cleaning">
+              <img class="img-slot" src="images/gallery/window-after.jpg" alt="Window after cleaning">
               <span style="position:absolute;top:8px;left:8px;background:#3092cf;color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;padding:2px 8px;border-radius:4px">After</span>
             </div>
           </div>
@@ -444,11 +437,11 @@
         <div data-cat="pressure" style="background:#fff;border:1px solid #dbe6ee;border-radius:26px;overflow:hidden">
           <div style="display:grid;grid-template-columns:1fr 1fr">
             <div style="position:relative;height:224px;min-width:0;overflow:hidden">
-              <img class="img-slot" src="images/pressure-before.jpg" alt="Driveway before pressure washing">
+              <img class="img-slot" src="images/gallery/pressure-before.jpg" alt="Driveway before pressure washing">
               <span style="position:absolute;top:8px;left:8px;background:rgba(246,250,252,0.85);color:#0c2031;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;padding:2px 8px;border-radius:4px">Before</span>
             </div>
             <div style="position:relative;height:224px;min-width:0;overflow:hidden">
-              <img class="img-slot" src="images/pressure-after.jpg" alt="Driveway after pressure washing">
+              <img class="img-slot" src="images/gallery/pressure-after.jpg" alt="Driveway after pressure washing">
               <span style="position:absolute;top:8px;left:8px;background:#3092cf;color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;padding:2px 8px;border-radius:4px">After</span>
             </div>
           </div>
@@ -461,11 +454,11 @@
         <div data-cat="gutter" style="background:#fff;border:1px solid #dbe6ee;border-radius:26px;overflow:hidden">
           <div style="display:grid;grid-template-columns:1fr 1fr">
             <div style="position:relative;height:224px;min-width:0;overflow:hidden">
-              <img class="img-slot" src="images/gutter-before.jpg" alt="Gutter before cleaning">
+              <img class="img-slot" src="images/gallery/gutter-before.jpg" alt="Gutter before cleaning">
               <span style="position:absolute;top:8px;left:8px;background:rgba(246,250,252,0.85);color:#0c2031;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;padding:2px 8px;border-radius:4px">Before</span>
             </div>
             <div style="position:relative;height:224px;min-width:0;overflow:hidden">
-              <img class="img-slot" src="images/gutter-after.jpg" alt="Gutter after cleaning">
+              <img class="img-slot" src="images/gallery/gutter-after.jpg" alt="Gutter after cleaning">
               <span style="position:absolute;top:8px;left:8px;background:#3092cf;color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;padding:2px 8px;border-radius:4px">After</span>
             </div>
           </div>
@@ -763,7 +756,7 @@
       <div class="faq-list">
         <details class="faq-item">
           <summary class="faq-q">Why do people call you the "hard-to-reach" guys?</summary>
-          <p class="faq-a">Between rope-access certification and water-fed pure-water poles, height just isn't a factor for us. Stairwell glass three storeys up, skylights, atrium panes, poolside windows and awkward balconies — if another crew quoted around it, chances are we'll take it on.</p>
+          <p class="faq-a">Between proper extension ladders and water-fed pure-water poles, height just isn't a factor for us. Stairwell glass three storeys up, skylights, atrium panes, poolside windows and awkward balconies — if another crew quoted around it, chances are we'll take it on.</p>
         </details>
         <details class="faq-item">
           <summary class="faq-q">What actually happens during a window clean?</summary>
@@ -804,7 +797,7 @@
   <footer style="background:#eaf3f9;border-top:1px solid #dbe6ee;color:#5a7183;padding:56px 24px">
     <div style="max-width:1152px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:40px;font-size:14px">
       <div>
-        <img src="/images/logo.svg" alt="Skyway Window Cleaning" width="510" height="192" style="display:block;height:64px;width:auto;margin-bottom:14px">
+        <img src="/images/brand/logo.svg" alt="Skyway Window Cleaning" width="510" height="192" style="display:block;height:64px;width:auto;margin-bottom:14px">
         <p style="line-height:1.7;max-width:280px;margin:0">Melbourne's hard-to-reach window cleaning specialists. Pressure washing and gutter clearing on request.</p>
       </div>
       <div>
@@ -820,7 +813,7 @@
         <div style="color:#0c2031;font-weight:600;text-transform:uppercase;letter-spacing:0.14em;font-size:12px;margin-bottom:12px">Get in touch</div>
         <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px">
           <li><a class="footer-link" href="tel:0426666354" style="color:#5a7183">0426 666 354</a></li>
-          <li><a class="footer-link" href="mailto:hello@skywaycleaning.com.au" style="color:#5a7183">hello@skywaycleaning.com.au</a></li>
+          <li><a class="footer-link" href="mailto:windowsskyway@gmail.com" style="color:#5a7183">windowsskyway@gmail.com</a></li>
           <li>Will &amp; Rory — 7 days a week</li>
           <li style="font-size:13px;line-height:1.7;padding-top:4px">Serving the Eastern Suburbs, Inner East, Bayside, Inner City &amp; surrounds</li>
         </ul>
@@ -988,7 +981,7 @@
           if (result.ok && result.body.success) {
             form.reset();
             btn.textContent = "Thanks — we'll be in touch ✓";
-            setStatus("Got it! Will or Rory will call you within 2 business hours.", false);
+            setStatus("Got it! Will or Rory will aim to call you within a couple of business days.", false);
             if (typeof gtag === 'function') {
               gtag('event', 'conversion', { 'send_to': 'AW-18434846558/8_HRCM_d3fscEN7etdZE' });
             }
