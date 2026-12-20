@@ -26,8 +26,32 @@
   </url>
   <url>
     <loc>https://www.skywaycleaning.com.au/blog</loc>
-    <lastmod>2026-09-28</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.skywaycleaning.com.au/post?slug=high-window-cleaning-melbourne</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.skywaycleaning.com.au/post?slug=cheapest-place-clean-your-windows</loc>
+    <lastmod>2026-09-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.skywaycleaning.com.au/post?slug=how-often-to-clean-gutters</loc>
+    <lastmod>2026-09-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.skywaycleaning.com.au/post?slug=how-often-to-clean-windows</loc>
+    <lastmod>2026-09-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
