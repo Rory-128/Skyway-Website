@@ -2,6 +2,8 @@
   "name": "skyway-cleaning-site",
   "private": true,
   "dependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^18.4.2",
     "resend": "^4.0.1"
   }
 }

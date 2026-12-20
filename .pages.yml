@@ -1,0 +1,64 @@
+# Pages CMS configuration — https://pagescms.org/docs/configuration/
+# Edit blog posts at https://app.pagescms.org after signing in with GitHub.
+
+media:
+  - name: blog
+    label: Blog images
+    input: images/blog
+    output: /images/blog
+    categories: [image]
+    rename: safe
+
+content:
+  - name: blog
+    label: Blog posts
+    type: collection
+    path: content/blog
+    # The filename becomes the post's web address: /post?slug=<filename>
+    filename:
+      template: '{primary}.md'
+      field: create
+    view:
+      fields: [title, date, draft]
+      primary: title
+      sort: [date, title]
+      search: [title, excerpt]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Published date
+        type: date
+        required: true
+        description: Posts are listed newest first.
+      - name: excerpt
+        label: Summary
+        type: text
+        description: Short summary shown on the blog page and in Google results.
+        options:
+          maxlength: 200
+      - name: image
+        label: Cover image
+        type: image
+        options:
+          media: blog
+      - name: alt
+        label: Cover image description
+        type: string
+        description: Describes the cover photo for screen readers and Google, e.g. "Cleaning second-storey windows with a water-fed pole".
+      - name: draft
+        label: Draft
+        type: boolean
+        default: false
+        description: Turn on to hide this post from the website.
+      - name: body
+        label: Post
+        type: rich-text
+        options:
+          format: markdown
+          media: blog

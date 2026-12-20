@@ -1,4 +1,14 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "functions": {
+    "api/posts.js": {
+      "includeFiles": "content/blog/**"
+    }
+  },
+  "images": {
+    "sizes": [828, 1920],
+    "formats": ["image/webp"],
+    "minimumCacheTTL": 2678400
+  }
 }

@@ -32,6 +32,7 @@ a { color: #175b8c; text-decoration: none; transition: color .15s ease, backgrou
 .post-body figure { margin:2em 0; }
 .post-body figure img { width:100%; border-radius:18px; display:block; }
 .post-body figcaption { color:#5a7183; font-size:14px; margin-top:8px; }
+.post-body img { max-width:100%; height:auto; border-radius:18px; display:block; margin:2em 0; }
 .back-link { display:inline-block; margin-top:48px; font-weight:600; }
 
 footer.blog-footer { background:#eaf3f9; border-top:1px solid #dbe6ee; color:#5a7183; padding:32px 24px; text-align:center; font-size:13px; }
