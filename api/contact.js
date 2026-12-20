@@ -1,10 +1,6 @@
 const { Resend } = require('resend');
 
-const NOTIFY_TO = [
-  'rory@manifestdigital.com.au',
-  'will@manifestdigital.com.au',
-  'windowsskyway@gmail.com',
-];
+const NOTIFY_TO = ['windowsskyway@gmail.com'];
 const FROM_ADDRESS = process.env.CONTACT_FROM_EMAIL || 'Skyway Cleaning <onboarding@resend.dev>';
 
 const MAX_LENGTHS = {
